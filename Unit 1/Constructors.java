@@ -1,6 +1,6 @@
 class add{   // new class "add"
-    int num1;
-    int num2;
+    private int num1;
+    private  int num2;
 
     add(int n1, int n2 ){
         num1 = n1;
